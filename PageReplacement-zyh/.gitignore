@@ -1,0 +1,6 @@
+target/
+cjpm.lock
+*.exe
+*.log.tmp
+/target/
+/.cjpm/
