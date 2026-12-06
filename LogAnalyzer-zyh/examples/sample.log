@@ -1,0 +1,5 @@
+INFO service started
+DEBUG request received
+WARN retry scheduled
+ERROR connection failed
+INFO service recovered
